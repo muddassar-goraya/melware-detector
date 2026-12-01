@@ -1,0 +1,6 @@
+torch
+transformers
+opencv-python
+pillow
+tkinterdnd2
+requests
