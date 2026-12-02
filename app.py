@@ -87,7 +87,7 @@ DROPZONE_HOVER = "#13233c"   # Drop zone active hover
 HISTORY_FILE = Path(__file__).parent / "scan_history.json"
 
 
-class GraphicalRiskMeter(tk.Canvas):
+class GraphicalRiskMeter():
     """Smooth graphical risk meter bar replacing ASCII text bars."""
 
     def __init__(self, parent, danger_score: float, width: int = 340, height: int = 24, bg: str = BG_DARK):
