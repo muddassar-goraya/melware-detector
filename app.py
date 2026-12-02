@@ -17,12 +17,10 @@ import math
 import os
 import re
 import threading
-import tkinter as tk
 import urllib.parse
 import webbrowser
 from datetime import datetime
 from pathlib import Path
-from tkinter import filedialog, messagebox, ttk
 from typing import Any, Dict, List, Optional, Union
 
 # Drag and drop support via tkinterdnd2 with graceful fallback
