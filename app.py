@@ -221,7 +221,7 @@ class HistoryStore:
 
 
 
-class MalwareDetectorApp(_BaseTk):
+class MalwareDetectorApp():
     def __init__(self):
         super().__init__()
         self.title("⚡ Cyber Threat Sentinel - Enterprise SOC Operations")
