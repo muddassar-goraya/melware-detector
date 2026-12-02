@@ -219,7 +219,6 @@ class HistoryStore:
         }
 
 
-_BaseTk = TkinterDnD.Tk if HAS_DND 
 
 
 class MalwareDetectorApp(_BaseTk):
